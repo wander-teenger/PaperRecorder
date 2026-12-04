@@ -1,0 +1,5 @@
+ctranslate2==4.6.0
+numpy==1.26.4
+PyYAML==6.0.4
+sentencepiece==0.2.1
+setuptools==80.9.0
